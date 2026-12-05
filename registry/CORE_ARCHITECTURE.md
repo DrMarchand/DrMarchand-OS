@@ -23,7 +23,7 @@ Design Orchard LLC
 ```
 
 - **Design Orchard LLC** holds legal and organizational authority for authorized company work.
-- **DrMarchand’s ⚙︎ Nɛuro-Forge Engine** executes and orchestrates within delegated permission.
+- **⚙︎ Nɛuro-Forge Engine** executes and orchestrates within delegated permission.
 - **DrMarchand’s OS™** presents, navigates, and routes state; it does not perform Engine execution merely because it displays the result.
 - **📚 DrMarchand’s ⚛︎ Library** preserves eligible records and evidence.
 
@@ -42,9 +42,17 @@ Credentials, private risk notes, private device names, and unpublished productio
 ## OS naming
 
 - **Current system identity:** `DrMarchand’s OS™`
-- `Infinity OS` and `Infinite OS` are superseded aliases and are not current names.
-- `∞` is an infinite-bridge concept inside the system; it is not a replacement system name.
+- **Infinity OS:** the infinity boundary.
+- **Infinite OS:** the infinite component; it is not the boundary.
+- Neither term is a superseded alias or a replacement name for DrMarchand’s OS™.
+- `∞` is symbolic notation whose exact boundary/bridge meaning must be identified by context.
 - Real machine identifiers may retain legacy spellings when compatibility requires them.
+
+## Version and development scope
+
+**Yoruba** is the first named version of DrMarchand’s OS™. **Titans** currently serve as OS version lines and controlled foundations for testing core and base code; a named version does not establish executable behavior or a release. **Design Orchard OS** is a distinct organizational OS development goal, not a synonym for DrMarchand’s OS™.
+
+Detailed private engineering records govern testing, code-level limitations, and evidence. Public documentation summarizes only purpose, verified behavior, relevant limitations, and approved release information. Neither source code nor a document can grant execution authority.
 
 ## Repository Registry
 

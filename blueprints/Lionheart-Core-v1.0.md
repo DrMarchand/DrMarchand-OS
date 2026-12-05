@@ -1,5 +1,10 @@
 # 🦁⚛︎ GitHub Blueprint — Lionheart Core v1.0
 
+> **Historical experimental blueprint — not current runtime authority.** This document records a proposed design from an earlier phase. Statements about Lionheart enforcement, automatic approval, cross-system control, or execution gates are **design proposals**, not evidence that a working public service exists or that any action is authorized. The current experimental implementation is restricted; its details are not documented in this public repository. Refer to current approved architecture and obtain explicit owner authorization for any protected operation. This document does not grant such authorization.
+>
+> **Status:** Historical design reference, retained for provenance. Do not use as a production security control, release approval, or mandatory Asana automation rule.
+
+
 ## 🧭 Glyph Metadata Legend
 
 | Glyph | Meaning |

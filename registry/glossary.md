@@ -7,13 +7,29 @@ Repository: `DrMarchand/DrMarchand-OS`
 
 The system presentation, navigation, routing, and lifecycle-state layer. `DrMarchand-OS` is the stable repository coordinate.
 
-`Infinity OS` and `Infinite OS` are superseded aliases, not current system identities.
+DrMarchand’s OS™ is not interchangeable with Infinity OS, Infinite OS, or Design Orchard OS.
 
-## ∞ bridge
+## Infinity OS
 
-An infinite-bridge architecture inside DrMarchand’s OS™. The infinity symbol describes the bridge concept; it does not rename the operating system.
+The infinity boundary in the architectural model. It is not an alias for the overall OS or the infinite component.
 
-## DrMarchand’s ⚙︎ Nɛuro-Forge Engine
+## Infinite OS
+
+The infinite component or part of the architecture. It is distinct from the Infinity OS boundary.
+
+## Yoruba and Titans
+
+Yoruba is the first named DrMarchand’s OS™ version. Titans are currently OS version lines and controlled foundations for evaluating core revisions and base code. Their names do not prove deployed functionality or release status.
+
+## Design Orchard OS
+
+A distinct organizational OS development goal supported by private experimentation; no deployed dependency on DrMarchand’s OS™ is established by this glossary.
+
+## ∞ notation
+
+Used for infinity-related boundary or bridge concepts when the corresponding contract defines that meaning. It does not rename an operating system.
+
+## ⚙︎ Nɛuro-Forge Engine
 
 The bounded execution and orchestration system used within the Laboratory context. It remains separate from DrMarchand’s OS™.
 

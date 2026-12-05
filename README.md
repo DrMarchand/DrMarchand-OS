@@ -11,8 +11,11 @@ The published system name is **DrMarchand’s OS™**.
 | Expression | Meaning |
 | --- | --- |
 | `DrMarchand’s OS™` | Current system identity |
-| `Infinity OS` / `Infinite OS` | Superseded aliases; replace in current prose |
-| `∞` | Infinite-bridge architecture inside the system, not the system name |
+| `Infinity OS` | Infinity boundary; a distinct architectural term, not a name for the OS |
+| `Infinite OS` | Infinite component; separate from the boundary and the overall OS |
+| `∞` | Symbolic notation used in boundary and bridge discussions; its meaning depends on the defined context |
+| `Yoruba` | First named DrMarchand’s OS™ version, not a certified release |
+| `Titans` | Named OS version lines also used as controlled foundations for testing core and base code |
 | local production markers | Private; they do not belong on GitHub public surfaces |
 | `DrMarchand-OS` | Stable repository / machine coordinate |
 
@@ -26,18 +29,24 @@ Machine identifiers and historical evidence may retain compatibility spellings w
 - keeps public presentation separate from private implementation;
 - consumes validated identity and relationship information from authoritative sources.
 
+## Version and core-test boundaries
+
+Yoruba is the first named OS version. Titans are currently version lines and controlled test foundations for evaluating core revisions and base code. Their broader roles remain under development; documentation alone does not demonstrate a running test environment, complete software release, or authorization to deploy. See [Yoruba](docs/versions/YORUBA.md) and [Titans](docs/versions/TITANS.md).
+
+**Design Orchard OS** is a separate organizational OS development goal. The two OS identities should not be merged or described as deployed integrations without verification. Detailed development records belong in private engineering sources; this public repository carries reviewed, purposeful summaries.
+
 ## Architecture
 
 ```mermaid
 flowchart LR
     H[Authorized human] --> OS[DrMarchand’s OS™]
     OS --> VIEW[Presentation / navigation / routing]
-    ENG[DrMarchand’s ⚙︎ Nɛuro-Forge Engine] --> STATE[Executed state / receipts]
+    ENG[⚙︎ Nɛuro-Forge Engine] --> STATE[Executed state / receipts]
     STATE --> OS
     LIB[Library records] --> OS
 ```
 
-**DrMarchand’s ⚙︎ Nɛuro-Forge Engine is not the OS.** The Engine executes and orchestrates within delegated permission; the OS presents and routes the resulting state.
+**⚙︎ Nɛuro-Forge Engine is not the OS.** The Engine executes and orchestrates within delegated permission; the OS presents and routes the resulting state.
 
 ## Registry map
 
