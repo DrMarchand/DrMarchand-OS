@@ -105,3 +105,17 @@ Decisions should be appended, not silently rewritten, unless a later decision ex
 **Evidence:** `registry/lineage/README.genesis-20260611.md` and `registry/lineage/LINEAGE_RECORD_20260915.json`.
 
 **Status:** Recorded 2026-09-15 by authorized-human instruction to find the old artifact, record its state, update what existed first, and run the lineage preservation workflow.
+
+---
+
+## Decision 010 — Distinguish Infinity OS, Infinite OS, and version testing
+
+**Decision (owner clarification dated 2026-12-05):** The current system name remains `DrMarchand’s OS™`. `Infinity OS` is the infinity boundary, and `Infinite OS` is the infinite component. Neither is a superseded alias. These are distinct architectural roles, not additional names for the overall OS. Machine identifiers retain their existing coordinates unless separately reviewed.
+
+**Version scope:** Yoruba is the first named DrMarchand’s OS™ version. Titans currently designate OS version lines and testing foundations for core revisions and base code; wider responsibilities, runtime functionality, and release state need separate evidence. Design Orchard OS is a distinct organizational OS development goal.
+
+**Documentation scope:** Private records contain extensive implementation, tests, limitations, failures, and history. Public documents are derived through accuracy, disclosure, and owner review, and retain useful purpose, verified capabilities, and limits without protected implementation details.
+
+**Supersession:** This clarification supersedes **only** Decision 005's characterization of Infinity OS and Infinite OS as superseded aliases. Decision 005 remains preserved as historical provenance. No deployment, security certification, permission delegation, or software release is established by this documentation decision.
+
+**Status:** Owner-defined direction recorded on 2026-12-05; GitHub draft review pending. Publication and promotion are not automatic.

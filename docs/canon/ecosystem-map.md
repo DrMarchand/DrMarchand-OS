@@ -28,31 +28,22 @@ Third-party AI tools may participate in research or development without redefini
 
 ## Mark rule
 
-Until further notice, `™` and `℠` are allowed only as functional folder names.
+Published marks and display names follow the reviewed identity and rights records for the specific work. `DrMarchand’s OS™` retains its established display name. Internal-only systems and components must not acquire commercial mark claims by inference.
 
-A marked folder and an otherwise identical unmarked folder are the same functional namespace:
+A marked name and an unmarked name are **not automatically the same filesystem namespace or legal identity**. Before changing a folder or machine identifier, reconcile the actual object, permissions, links, integrations, external references, and intended authority. Do not rename machine coordinates merely to harmonize public prose.
 
-```text
-Name™  == Name
-Name℠  == Name
-```
-
-This equivalence is functional, not a command to merge blindly. Before compaction, reconcile contents, object identity, permissions, links, shortcuts, scripts, configuration, and external references. Once reconciled, the unmarked folder is the preferred compacted home.
-
-Marks should not be added to public prose, website copy, repository titles/descriptions, ordinary documentation, or new machine identifiers under the current rule.
-
-Existing machine identifiers and historical evidence remain as observed until separately migrated or archived.
+Earlier mark conventions are preserved in Git history as historical guidance; current approved policy takes precedence.
 
 ## OS boundary
 
-The current public name is **DrMarchand’s OS**.
+The current system name is **DrMarchand’s OS™**.
 
-```text
-Infinite = bridge within DrMarchand’s OS
-Infinity = boundary of DrMarchand’s OS
-```
+- **Infinity OS** denotes the infinity boundary.
+- **Infinite OS** denotes the infinite component or part.
+- They are distinct architectural terms, not aliases or replacements for DrMarchand’s OS™.
+- **Design Orchard OS** is a separate organizational OS development goal; its implementation should not be inferred from this public map.
 
-Infinite and Infinity are architectural functions. They are not alternate names for the OS.
+Yoruba is the first named DrMarchand’s OS™ version. Titans currently serve as OS version lines and controlled core-code testing foundations; those roles remain subject to validation.
 
 ## Execution boundary
 
@@ -85,6 +76,10 @@ External providers are operating surfaces and bridges, not sources of Design Orc
 - OneDrive — finalized or sealed records where designated.
 - iCloud — Apple/local-personal bridge where designated.
 - Asana — execution task surface.
+
+## Private engineering to public documentation
+
+Private engineering records explain requirements, design, code, tests, risks, failures, history, and authorization boundaries. Public documents are reviewed summaries of material purpose, demonstrated behavior, limits, and status. Publication is deliberate; neither a repository file nor an isolated test grants execution authority.
 
 ## Publication rule
 
