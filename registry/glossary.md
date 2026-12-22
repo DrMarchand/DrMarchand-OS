@@ -56,3 +56,12 @@ A versioned source of engineering meaning for the repository in which it lives. 
 ## Machine identifier
 
 A stable coordinate such as a repository slug, route, path, database name, or bridge ID. Machine identifiers may preserve compatibility spelling without becoming published product names.
+
+
+## 📒 DrMarchand’s ⚛︎ Notebook
+
+The map-presentation and navigation surface that holds and presents Atlas mappings. It is not the Library collection and does not own or replace the resources it maps. Navigation does not itself grant modification, execution, or publication authority.
+
+## Bookshelves and books
+
+Bookshelves are organizational structures within the Library. Books are the resources held by the collection. Reorganizing a shelf does not rewrite the identity or provenance of the resources it contains.
