@@ -119,3 +119,14 @@ Decisions should be appended, not silently rewritten, unless a later decision ex
 **Supersession:** This clarification supersedes **only** Decision 005's characterization of Infinity OS and Infinite OS as superseded aliases. Decision 005 remains preserved as historical provenance. No deployment, security certification, permission delegation, or software release is established by this documentation decision.
 
 **Status:** Owner-defined direction recorded on 2026-12-05; GitHub draft review pending. Publication and promotion are not automatic.
+
+
+## Decision 011 — Library, Notebook, and Atlas relationship
+
+**Decision (owner direction dated 2026-12-22):** The Library is the collection and preservation environment; bookshelves organize the collection; books are the resources held. Atlas maps entities, locations, shelves, resources, and relationships across the Library and other environments. DrMarchand’s ⚛︎ Notebook holds and presents Atlas mappings as a navigation surface.
+
+**Boundary:** A map does not own or replace the resources it maps. Resource identity and provenance persist through shelf reorganization or movement. Atlas updates do not alter mapped contents. Notebook navigation does not grant modification, execution, publication, or transfer authority.
+
+**Scope:** This is a conceptual architecture record, not evidence that every component or runtime behavior has been implemented. The additive concept record is `registry/concepts/library-notebook-atlas.md`.
+
+**Status:** Proposed for owner review; no implementation or release claim.
