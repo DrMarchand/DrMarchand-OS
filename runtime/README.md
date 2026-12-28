@@ -6,6 +6,7 @@ model.
 ## Implemented boundaries
 
 - `Bookshelf` stores registered artifacts (in memory in this reference build).
+- `address_space.py` provides a reference Shelf registry, logical Book addresses, Notebook location index, revision-pinned anchor resolver, and in-memory revision adapter.
 - `Notebook` organizes Composition and Journal identifiers.
 - `Composition` records explicit, numbered revisions.
 - `Journal` exposes append-only entry operations and defensive-copy reads.
@@ -25,7 +26,7 @@ From the repository root:
 python -m unittest discover -s tests -v
 ```
 
-GitHub Actions runs the same test suite for relevant pushes and pull requests.
+GitHub Actions runs the same test suite for relevant pushes and pull requests, including address-space boundary tests.
 
 ## Deliberate limitations
 
