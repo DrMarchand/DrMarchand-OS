@@ -1,0 +1,30 @@
+name: Workspace runtime tests
+
+on:
+  push:
+    paths:
+      - "runtime/**"
+      - "tests/**"
+      - ".github/workflows/workspace-runtime-tests.yml"
+  pull_request:
+    paths:
+      - "runtime/**"
+      - "tests/**"
+      - ".github/workflows/workspace-runtime-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  workspace-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run workspace boundary tests
+        run: python -m unittest discover -s tests -v
