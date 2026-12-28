@@ -6,7 +6,8 @@ model.
 ## Implemented boundaries
 
 - `Bookshelf` stores registered artifacts (in memory in this reference build).
-- `address_space.py` provides a reference Shelf registry, logical Book addresses, Notebook location index, revision-pinned anchor resolver, and in-memory revision adapter.
+- `address_space.py` provides logical Book addresses, Notebook location references, revision-pinned anchor resolution, and the in-memory test adapter.
+- `storage_sqlite.py` provides a local durable SQLite adapter for Shelf/Book catalogs, immutable revisions, anchor coordinates, and Notebook references. Revision lookup is Shelf-scoped.
 - `Notebook` organizes Composition and Journal identifiers.
 - `Composition` records explicit, numbered revisions.
 - `Journal` exposes append-only entry operations and defensive-copy reads.
@@ -32,9 +33,9 @@ GitHub Actions runs the same test suite for relevant pushes and pull requests, i
 
 This is a reference runtime, not a production OS release.
 
-- Bookshelf storage is process-local memory; it is not durable or append-only.
+- The original `Bookshelf` class remains process-local memory. `SQLiteBookshelfAdapter` is a separate local durable reference provider; it is not a distributed or multi-writer store.
 - Authorization callbacks are policy hooks, not authentication or identity proof.
-- No remote tool execution, network transport, sync, autosave, encryption, or
+- No remote tool execution, network transport, distributed sync, autosave, encryption, or
   multi-user concurrency is implemented.
 - Journal append-only behavior is enforced through this object's public API;
   it is not a tamper-proof audit log.
