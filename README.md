@@ -73,3 +73,16 @@ Do not publish credentials, private storage topology, private device identity, u
 **Operating environment:** 🔬 DrMarchand’s Lab⚛︎ratory
 
 See [`RIGHTS.md`](RIGHTS.md) and [`LICENSE.md`](LICENSE.md) for repository-specific rights and license terms. Final promotion remains an authorized-human decision supported by evidence.
+
+
+## Executable reference slice
+
+A limited Python workspace reference runtime exists under `runtime/`. It models Bookshelf storage (in memory), Notebook organization, Composition revisions, Journal append operations, Workbench opening, and authorization-gated Toolbox invocation. It is not a complete OS runtime or production storage/identity system.
+
+Run its regression suite from the repository root:
+
+```sh
+python -m unittest discover -s tests -v
+```
+
+GitHub Actions runs this suite for relevant pushes and pull requests. A passing suite validates only the tested reference behavior; it does not establish production readiness, durable persistence, authentication, deployment, or authority. See [runtime limitations](runtime/README.md).
