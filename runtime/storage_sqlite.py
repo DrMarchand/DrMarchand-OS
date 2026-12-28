@@ -12,7 +12,8 @@ import os
 import sqlite3
 
 from runtime.address_space import (
-    AddressError, AnchorRecord, BookRecord, RevisionRecord, ShelfRecord,
+    AddressError, AnchorRecord, BookRecord, LogicalAddress, RevisionRecord,
+    ShelfRecord, _required_text, _safe_segment,
 )
 
 
@@ -92,6 +93,9 @@ class SQLiteBookshelfAdapter(object):
         self._connection.close()
 
     def add_shelf(self, shelf_id, namespace, name):
+        shelf_id = _safe_segment(shelf_id, "shelf_id")
+        namespace = _safe_segment(namespace, "namespace")
+        name = _required_text(name, "name")
         try:
             with self._connection:
                 self._connection.execute(
@@ -112,6 +116,9 @@ class SQLiteBookshelfAdapter(object):
         return ShelfRecord(*row)
 
     def add_book(self, shelf_id, book_id, title, media_type="text/plain"):
+        book_id = _safe_segment(book_id, "book_id")
+        title = _required_text(title, "title")
+        media_type = _required_text(media_type, "media_type")
         self.get_shelf(shelf_id)
         try:
             with self._connection:
@@ -208,6 +215,10 @@ class SQLiteBookshelfAdapter(object):
         return self.get_revision_for_shelf(rows[0][0], book_id, revision_id)
 
     def add_notebook_reference(self, notebook_id, reference_name, address):
+        notebook_id = _safe_segment(notebook_id, "notebook_id")
+        reference_name = _required_text(reference_name, "reference_name")
+        parsed = LogicalAddress.parse(address)
+        address = str(parsed)
         try:
             with self._connection:
                 self._connection.execute(
