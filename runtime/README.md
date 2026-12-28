@@ -8,12 +8,24 @@ model.
 - `Bookshelf` stores registered artifacts (in memory in this reference build).
 - `address_space.py` provides logical Book addresses, Notebook location references, revision-pinned anchor resolution, and the in-memory test adapter.
 - `storage_sqlite.py` provides a local durable SQLite adapter for Shelf/Book catalogs, immutable revisions, anchor coordinates, and Notebook references. Revision lookup is Shelf-scoped.
+- `workspace_navigation.py` connects Workbench navigation to a selected Shelf, Notebook reference lookup, and exact address resolution. It fails closed on missing Shelf context or cross-Shelf references.
 - `Notebook` organizes Composition and Journal identifiers.
 - `Composition` records explicit, numbered revisions.
 - `Journal` exposes append-only entry operations and defensive-copy reads.
 - `Workbench` opens artifacts already present on the Bookshelf.
 - `Toolbox` registers named capabilities and checks an authorization callback
   before each invocation.
+
+## Workbench–Notebook–Bookshelf flow
+
+`NavigationSession` is the reference integration boundary:
+
+1. Workbench context selects one explicit Shelf.
+2. Notebook supplies a named, revision-pinned logical address.
+3. The address resolver verifies namespace, Shelf, Book, revision, anchor, and content hash.
+4. Workbench receives the resolved content location; switching Shelves closes the prior location.
+
+The session supports the in-memory `NotebookIndex` and the SQLite adapter's persistent Notebook-reference lookup. It does not edit content or imply save/publish authority.
 
 ## Architecture
 
