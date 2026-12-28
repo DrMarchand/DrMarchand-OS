@@ -26,6 +26,9 @@ Design Orchard LLC
 - **⚙︎ Nɛuro-Forge Engine** executes and orchestrates within delegated permission.
 - **DrMarchand’s OS™** presents, navigates, and routes state; it does not perform Engine execution merely because it displays the result.
 - **📚 DrMarchand’s ⚛︎ Library** preserves eligible records and evidence.
+- **🪑 Workbench** is the active preparation/workspace surface and may use authorized capabilities from **🧰 Toolbox**.
+- **📚 Bookshelf** organizes and preserves Notebook, Composition, and Journal artifacts; it is distinct from the active Workbench.
+- **📒 Notebook** organizes **📓 Composition(s)** and **📔 Journal** records while preserving their distinct identities.
 
 ## Identity authority
 
@@ -63,7 +66,7 @@ registry/
   CORE_ARCHITECTURE.md
   decisions.md
   glossary.md
-  concepts/
+  concepts/  (including Workbench, Toolbox, Bookshelf, Notebook, Composition, Journal)
 ```
 
 The decision ledger is append-oriented: later decisions supersede earlier ones explicitly instead of pretending the earlier record never existed.
