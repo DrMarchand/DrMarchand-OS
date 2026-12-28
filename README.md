@@ -54,6 +54,7 @@ flowchart LR
 - [`registry/decisions.md`](registry/decisions.md) - append-only architectural decisions and supersession records.
 - [`registry/glossary.md`](registry/glossary.md) - compact terminology map.
 - [`registry/concepts/`](registry/concepts/) - long-form concept records.
+- [Master completion ledger](governance/MASTER-COMPLETION-LEDGER-v0.1.md) - evidence-weighted completion baseline, acceptance criteria, and release gates.
 - [`schemas/mysql/neuro_forge_engine/2026_07_05_atlas_runtime_seed.sql`](schemas/mysql/neuro_forge_engine/2026_07_05_atlas_runtime_seed.sql) - historical Atlas runtime seed; presence does not prove deployment.
 - [`protocols/`](protocols/) - protocol documents where present.
 
