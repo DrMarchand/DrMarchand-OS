@@ -199,7 +199,12 @@ class AddressResolver(object):
         if active_shelf_id is not None and active_shelf_id != parsed.shelf_id:
             raise AddressError("SHELF_CONTEXT_MISMATCH", "address is outside active Shelf")
         self.registry.get_book(parsed.shelf_id, parsed.book_id)
-        revision = self.storage.get_revision(parsed.book_id, parsed.revision_id)
+        if hasattr(self.storage, "get_revision_for_shelf"):
+            revision = self.storage.get_revision_for_shelf(
+                parsed.shelf_id, parsed.book_id, parsed.revision_id
+            )
+        else:
+            revision = self.storage.get_revision(parsed.book_id, parsed.revision_id)
         if revision.book_id != parsed.book_id:
             raise AddressError("INTEGRITY_FAILURE", "revision Book identity mismatch")
         anchor = revision.anchors.get(parsed.anchor_id)
