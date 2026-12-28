@@ -82,6 +82,11 @@ class SQLiteBookshelfTests(unittest.TestCase):
             self.store.add_notebook_reference("nb-1", "Topology", address)
         self.assertEqual(caught.exception.code, "REFERENCE_EXISTS")
 
+    def test_notebook_rejects_invalid_logical_address(self):
+        with self.assertRaises(AddressError) as caught:
+            self.store.add_notebook_reference("nb-1", "Bad", "not-a-bookshelf-uri")
+        self.assertEqual(caught.exception.code, "INVALID_ADDRESS")
+
     def test_unknown_shelf_does_not_accept_book(self):
         with self.assertRaises(AddressError) as caught:
             self.store.add_book("missing", "book", "Title")
