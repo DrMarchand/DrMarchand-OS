@@ -9,6 +9,7 @@ model.
 - `address_space.py` provides logical Book addresses, Notebook location references, revision-pinned anchor resolution, and the in-memory test adapter.
 - `storage_sqlite.py` provides a local durable SQLite adapter for Shelf/Book catalogs, immutable revisions, anchor coordinates, and Notebook references. Revision lookup is Shelf-scoped.
 - `workspace_navigation.py` connects Workbench navigation to a selected Shelf, Notebook reference lookup, and exact address resolution. It fails closed on missing Shelf context or cross-Shelf references.
+- `workspace_topology.py` defines typed Notebook routes for Composition, Journal, and Atlas. Composition and Journal resolve to typed Bookshelf Books; Atlas delegates to an explicit Atlas resolver adapter and is never treated as a Book.
 - `Notebook` organizes Composition and Journal identifiers.
 - `Composition` records explicit, numbered revisions.
 - `Journal` exposes append-only entry operations and defensive-copy reads.
@@ -26,6 +27,16 @@ model.
 4. Workbench receives the resolved content location; switching Shelves closes the prior location.
 
 The session supports the in-memory `NotebookIndex` and the SQLite adapter's persistent Notebook-reference lookup. It does not edit content or imply save/publish authority.
+
+## Workbench domain routes
+
+The typed topology exposes four paths:
+
+- `Workbench → Notebook → Bookshelf → Composition`: resolves a Book whose media type is `composition`.
+- `Workbench → Notebook → Bookshelf → Journal`: resolves a Book whose media type is `journal`; journal entries remain chronological records rather than Composition revisions.
+- `Workbench → Notebook → Atlas`: delegates an `atlas://` reference to an explicit Atlas adapter. Atlas remains a separate identity/relationship/state-reference domain, not a Bookshelf copy.
+
+`TypedNotebookIndex` preserves route type and target URI. `WorkspaceTopology` rejects route-type mismatches, invalid URI domains, and missing Atlas adapters. The Atlas adapter is an integration seam only; no live Atlas implementation or cross-component contract is claimed.
 
 ## Architecture
 
