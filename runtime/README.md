@@ -13,6 +13,10 @@ model.
 - `Toolbox` registers named capabilities and checks an authorization callback
   before each invocation.
 
+## Architecture
+
+- [Dynamic Bookshelf address-space draft](BOOKSHELF-ADDRESS-SPACE-v0.1.md) defines logical Shelf/Book coordinates, Notebook resolution, stable content anchors, and storage-provider independence. It is a draft; implementation contract freeze is pending.
+
 ## Run tests
 
 From the repository root:
