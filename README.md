@@ -21,6 +21,12 @@ The published system name is **DrMarchand’s OS™**.
 
 Machine identifiers and historical evidence may retain compatibility spellings where changing them would break a real path, API, database, or reference. They must be labeled as coordinates, not promoted as current names.
 
+## Company attribution and brand display
+
+This repository consumes the company-wide [Attribution and Brand Display Standard](https://github.com/DrMarchand/DesignOrchard.LLC/blob/main/ATTRIBUTION-AND-BRAND-DISPLAY-STANDARD.md). The legal entity is Design Orchard LLC. Computing, software, research and development work route to the DrMarchand’s Laboratory DBA; graphic design and creative-production work route to KEJ Studio; company-wide work without a designated branch routes to Design Orchard LLC.
+
+Attribution routing and public mark display are metadata/presentation rules, not automatic copyright assignments, licenses, or ownership findings. Work-specific rights records remain controlling.
+
 ## Purpose
 
 - presents system state without claiming execution;
@@ -74,7 +80,6 @@ Do not publish credentials, private storage topology, private device identity, u
 **Operating environment:** 🔬 DrMarchand’s Lab⚛︎ratory
 
 See [`RIGHTS.md`](RIGHTS.md) and [`LICENSE.md`](LICENSE.md) for repository-specific rights and license terms. Final promotion remains an authorized-human decision supported by evidence.
-
 
 ## Executable reference slice
 
